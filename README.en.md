@@ -1,6 +1,6 @@
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-> This is a translation of the Korean README. Linked documents are written in Korean.
+> This is a translation of the Korean README.
 
 <div align="center">
 
@@ -36,7 +36,7 @@ This repository is a collection of Lua mods built on **UE4SS (Unreal Engine 4/5 
 ## 📦 Mod Details
 
 ### 1. 🌌 GravityMod (real-time gravity & physics control mod)
-> **Module path:** [`GravityMod/`](GravityMod) | **Detailed documentation:** [`GravityMod/README.md`](GravityMod/README.md)
+> **Module path:** [`GravityMod/`](GravityMod) | **Detailed documentation:** [`GravityMod/README.en.md`](GravityMod/README.en.md)
 
 Controls the player character's gravity and kinetic energy in real time.  
 Because of how Unreal Engine works, the `WorldSettings` actor is recreated when the level changes or when you respawn at a checkpoint, which reverts gravity. A **250 ms asynchronous guardian loop (`LoopAsync`)** fully guards against this.
@@ -55,7 +55,7 @@ Because of how Unreal Engine works, the `WorldSettings` actor is recreated when 
 ---
 
 ### 2. 🪟 WindowModeFix (fix for windowed mode being forced to fullscreen)
-> **Module path:** [`WindowModeFix/`](WindowModeFix) | **Detailed documentation:** [`WindowModeFix/README.md`](WindowModeFix/README.md)
+> **Module path:** [`WindowModeFix/`](WindowModeFix) | **Detailed documentation:** [`WindowModeFix/README.en.md`](WindowModeFix/README.en.md)
 
 HANS's built-in Blueprint (`WBP_MainMenuUI`) has a defect: every time you enter the main menu, it forcibly appends `f` to the current resolution and applies fullscreen.  
 This mod uses a **timing-marker window (0.5 s)** hooking technique that detects the interval between calls to the Kismet String conversion function and the settings-apply function. It precisely intercepts only the buggy call and immediately replaces it with the actual window mode the player saved (`Settings.ini`).
@@ -66,7 +66,7 @@ This mod uses a **timing-marker window (0.5 s)** hooking technique that detects 
 ---
 
 ### 3. 🏆 UnlockAllMod (fully automatic unlocker for all skins & achievements)
-> **Module path:** [`UnlockAllMod/`](UnlockAllMod) | **Detailed documentation:** [`UnlockAllMod/README.md`](UnlockAllMod/README.md)
+> **Module path:** [`UnlockAllMod/`](UnlockAllMod) | **Detailed documentation:** [`UnlockAllMod/README.en.md`](UnlockAllMod/README.en.md)
 
 **As soon as the game starts, with no key input**, all **45 hidden watermelon skins** and **all 23 achievements (with triggering of real Steam achievement pop-ups)** in the game are unlocked automatically (100%).
 
@@ -267,4 +267,4 @@ hans-mods-test/
 
 ## 📚 Further Research and Technical Documents (Documentation)
 
-* 🎵 [**HANS audio pipeline analysis & BGM modding research notes**](docs/AUDIO_RESEARCH.md) (`docs/AUDIO_RESEARCH.md`): A report analyzing the in-game sound class hierarchy and the MASTER bus direct-routing leak (Bypass) phenomenon
+* 🎵 [**HANS audio pipeline analysis & BGM modding research notes**](docs/AUDIO_RESEARCH.en.md) (`docs/AUDIO_RESEARCH.en.md`): A report analyzing the in-game sound class hierarchy and the MASTER bus direct-routing leak (Bypass) phenomenon

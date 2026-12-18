@@ -1,3 +1,5 @@
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # WindowModeFix for HANS (UE4SS)
 
 Steam 인디 플랫포머 게임 **HANS**에서 창 모드가 메인 메뉴 진입 시 강제로 전체화면으로 초기화되는 엔진/블루프린트 버그를 수정하는 픽스 모드입니다.  

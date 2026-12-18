@@ -1,6 +1,6 @@
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-> 本文是韩文 README 的翻译。链接的文档均为韩文。
+> 本文是韩文 README 的翻译。
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 ## 📦 模组详细构成
 
 ### 1. 🌌 GravityMod（实时重力与物理控制模组）
-> **模块路径：** [`GravityMod/`](GravityMod) | **详细文档：** [`GravityMod/README.md`](GravityMod/README.md)
+> **模块路径：** [`GravityMod/`](GravityMod) | **详细文档：** [`GravityMod/README.zh-CN.md`](GravityMod/README.zh-CN.md)
 
 实时控制玩家角色的重力和动能。  
 由于 Unreal Engine 的特性，切换关卡或在检查点复活时 `WorldSettings` Actor 会被重新生成，导致重力恢复原值；本模组通过 **250ms 异步守护循环（`LoopAsync`）** 完全防止这一现象。
@@ -55,7 +55,7 @@
 ---
 
 ### 2. 🪟 WindowModeFix（修复窗口模式被强制切换为全屏的 bug）
-> **模块路径：** [`WindowModeFix/`](WindowModeFix) | **详细文档：** [`WindowModeFix/README.md`](WindowModeFix/README.md)
+> **模块路径：** [`WindowModeFix/`](WindowModeFix) | **详细文档：** [`WindowModeFix/README.zh-CN.md`](WindowModeFix/README.zh-CN.md)
 
 HANS 内置的蓝图（`WBP_MainMenuUI`）存在一个缺陷：每次进入主菜单时，都会在当前分辨率后强制追加 `f`，从而强制应用全屏。  
 本模组采用 **时间标记窗口（0.5 秒）** Hook 技术，检测 Kismet String 转换函数与设置应用函数之间的调用间隔，只精确拦截有 bug 的调用，并立即替换为玩家保存的实际窗口模式（`Settings.ini`）。
@@ -66,7 +66,7 @@ HANS 内置的蓝图（`WBP_MainMenuUI`）存在一个缺陷：每次进入主�
 ---
 
 ### 3. 🏆 UnlockAllMod（全部皮肤与成就全自动解锁工具）
-> **模块路径：** [`UnlockAllMod/`](UnlockAllMod) | **详细文档：** [`UnlockAllMod/README.md`](UnlockAllMod/README.md)
+> **模块路径：** [`UnlockAllMod/`](UnlockAllMod) | **详细文档：** [`UnlockAllMod/README.zh-CN.md`](UnlockAllMod/README.zh-CN.md)
 
 **无需任何按键，游戏一启动**，游戏内隐藏的 **全部 45 种西瓜皮肤** 和 **全部 23 项成就（联动触发真实的 Steam 成就弹窗）** 就会 100% 自动解锁。
 
@@ -267,4 +267,4 @@ hans-mods-test/
 
 ## 📚 更多研究与技术文档（Documentation）
 
-* 🎵 [**HANS 音频流水线分析 & BGM 模组制作研究记录**](docs/AUDIO_RESEARCH.md)（`docs/AUDIO_RESEARCH.md`）：关于游戏内声音类层级结构以及 MASTER 总线直连泄漏（Bypass）现象的分析报告
+* 🎵 [**HANS 音频流水线分析 & BGM 模组制作研究记录**](docs/AUDIO_RESEARCH.zh-CN.md)（`docs/AUDIO_RESEARCH.zh-CN.md`）：关于游戏内声音类层级结构以及 MASTER 总线直连泄漏（Bypass）现象的分析报告

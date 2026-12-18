@@ -1,6 +1,6 @@
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-> この文書は韓国語 README の翻訳です。リンク先のドキュメントは韓国語で書かれています。
+> この文書は韓国語 README の翻訳です。
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 ## 📦 MOD の詳細構成
 
 ### 1. 🌌 GravityMod（リアルタイム重力＆物理制御 MOD）
-> **モジュールのパス:** [`GravityMod/`](GravityMod) | **詳細ドキュメント:** [`GravityMod/README.md`](GravityMod/README.md)
+> **モジュールのパス:** [`GravityMod/`](GravityMod) | **詳細ドキュメント:** [`GravityMod/README.ja.md`](GravityMod/README.ja.md)
 
 プレイヤーキャラクターの重力と運動エネルギーをリアルタイムで制御します。  
 Unreal Engine の特性上、レベルが変わったりチェックポイントで復活したりすると `WorldSettings` アクターが再生成されて重力が元に戻ってしまう現象を、**250ms の非同期ガーディアンループ（`LoopAsync`）** によって完全に防ぎます。
@@ -55,7 +55,7 @@ Unreal Engine の特性上、レベルが変わったりチェックポイント
 ---
 
 ### 2. 🪟 WindowModeFix（ウィンドウモードが強制的にフルスクリーンになるバグの修正）
-> **モジュールのパス:** [`WindowModeFix/`](WindowModeFix) | **詳細ドキュメント:** [`WindowModeFix/README.md`](WindowModeFix/README.md)
+> **モジュールのパス:** [`WindowModeFix/`](WindowModeFix) | **詳細ドキュメント:** [`WindowModeFix/README.ja.md`](WindowModeFix/README.ja.md)
 
 HANS の内蔵ブループリント（`WBP_MainMenuUI`）には、メインメニューに入るたびに現在の解像度の後ろへ強制的に `f` を付け加えてフルスクリーンを適用してしまう不具合があります。  
 この MOD は、Kismet String 変換関数と設定適用関数の呼び出し間隔を検知する **タイミングマーカーウィンドウ（0.5 秒）** によるフック手法で、バグの呼び出しだけを精密に横取りし、プレイヤーが保存した実際のウィンドウモード（`Settings.ini`）に即座に置き換えます。
@@ -66,7 +66,7 @@ HANS の内蔵ブループリント（`WBP_MainMenuUI`）には、メインメ�
 ---
 
 ### 3. 🏆 UnlockAllMod（全スキン＆実績の全自動解除ツール）
-> **モジュールのパス:** [`UnlockAllMod/`](UnlockAllMod) | **詳細ドキュメント:** [`UnlockAllMod/README.md`](UnlockAllMod/README.md)
+> **モジュールのパス:** [`UnlockAllMod/`](UnlockAllMod) | **詳細ドキュメント:** [`UnlockAllMod/README.ja.md`](UnlockAllMod/README.ja.md)
 
 **キー入力なしで、ゲームが起動するとすぐに**、ゲーム内の隠された **全 45 種のスイカスキン** と **全 23 種の実績（実際の Steam 実績ポップアップのトリガーと連動）** が 100% 自動で解除されます。
 
@@ -267,4 +267,4 @@ hans-mods-test/
 
 ## 📚 追加の研究と技術ドキュメント（Documentation）
 
-* 🎵 [**HANS オーディオパイプライン分析 & BGM モディング研究記録**](docs/AUDIO_RESEARCH.md)（`docs/AUDIO_RESEARCH.md`）: ゲーム内のサウンドクラス階層構造と、MASTER バス直結リーク（Bypass）現象の分析レポート
+* 🎵 [**HANS オーディオパイプライン分析 & BGM モディング研究記録**](docs/AUDIO_RESEARCH.ja.md)（`docs/AUDIO_RESEARCH.ja.md`）: ゲーム内のサウンドクラス階層構造と、MASTER バス直結リーク（Bypass）現象の分析レポート
