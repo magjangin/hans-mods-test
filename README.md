@@ -34,7 +34,7 @@
 ## 📦 모드 상세 구성
 
 ### 1. 🌌 GravityMod (실시간 중력 & 물리 제어 모드)
-> **모듈 경로:** [`GravityMod/`](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/GravityMod) | **상세 문서:** [`GravityMod/README.md`](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/GravityMod/README.md)
+> **모듈 경로:** [`GravityMod/`](GravityMod) | **상세 문서:** [`GravityMod/README.md`](GravityMod/README.md)
 
 플레이어 캐릭터의 중력과 운동 에너지를 실시간으로 제어합니다.  
 언리얼 엔진 특성상 레벨이 변경되거나 체크포인트에서 부활할 때 `WorldSettings` 액터가 재생성되며 중력이 원복되는 현상을 **250ms 비동기 가디언 루프(`LoopAsync`)**를 통해 완전 방어합니다.
@@ -53,7 +53,7 @@
 ---
 
 ### 2. 🪟 WindowModeFix (창 모드 강제 전체화면 버그 픽스)
-> **모듈 경로:** [`WindowModeFix/`](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/WindowModeFix) | **상세 문서:** [`WindowModeFix/README.md`](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/WindowModeFix/README.md)
+> **모듈 경로:** [`WindowModeFix/`](WindowModeFix) | **상세 문서:** [`WindowModeFix/README.md`](WindowModeFix/README.md)
 
 HANS의 내장 블루프린트(`WBP_MainMenuUI`)는 메인 메뉴에 진입할 때마다 현재 해상도 뒤에 강제로 `f`를 덧붙여 전체화면을 강제 적용하는 결함이 있습니다.  
 이 모드는 Kismet String 변환 함수와 설정 적용 함수의 호출 간격을 감지하는 **타이밍 마커 윈도우(0.5초)** 후킹 기법으로 버그 호출만을 정밀 가로채 플레이어가 저장한 실제 창 모드(`Settings.ini`)로 즉각 대체합니다.
@@ -64,7 +64,7 @@ HANS의 내장 블루프린트(`WBP_MainMenuUI`)는 메인 메뉴에 진입할 �
 ---
 
 ### 3. 🏆 UnlockAllMod (모든 스킨 & 업적 전자동 해금기)
-> **모듈 경로:** [`UnlockAllMod/`](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/UnlockAllMod) | **상세 문서:** [`UnlockAllMod/README.md`](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/UnlockAllMod/README.md)
+> **모듈 경로:** [`UnlockAllMod/`](UnlockAllMod) | **상세 문서:** [`UnlockAllMod/README.md`](UnlockAllMod/README.md)
 
 **키 입력 없이 게임이 실행되면 즉시** 게임 내 숨겨진 **45종 모든 수박 스킨**과 **23종 모든 업적(실제 Steam 도전과제 팝업 트리거 연동)**이 100% 자동 해금됩니다.
 
@@ -265,4 +265,4 @@ hans-mods-test/
 
 ## 📚 추가 연구 및 기술 문서 (Documentation)
 
-* 🎵 [**HANS 오디오 파이프라인 분석 & BGM 모딩 연구 기록**](file:///h:/ue4ss%20mod%20test/hans%20mods%20test/docs/AUDIO_RESEARCH.md) (`docs/AUDIO_RESEARCH.md`): 인게임 사운드 클래스 계층 구조 및 MASTER 버스 직결 누수(Bypass) 현상 분석 리포트
+* 🎵 [**HANS 오디오 파이프라인 분석 & BGM 모딩 연구 기록**](docs/AUDIO_RESEARCH.md) (`docs/AUDIO_RESEARCH.md`): 인게임 사운드 클래스 계층 구조 및 MASTER 버스 직결 누수(Bypass) 현상 분석 리포트
