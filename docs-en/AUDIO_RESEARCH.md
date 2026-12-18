@@ -1,4 +1,4 @@
-[한국어](AUDIO_RESEARCH.md) · [English](AUDIO_RESEARCH.en.md) · [日本語](AUDIO_RESEARCH.ja.md) · [简体中文](AUDIO_RESEARCH.zh-CN.md)
+[한국어](../docs/AUDIO_RESEARCH.md) · [English](../docs-en/AUDIO_RESEARCH.md) · [日本語](../docs-ja/AUDIO_RESEARCH.md) · [简体中文](../docs-zh-CN/AUDIO_RESEARCH.md)
 
 > This is a translation of the Korean document.
 

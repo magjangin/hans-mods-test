@@ -267,4 +267,4 @@ hans-mods-test/
 
 ## 📚 Further Research and Technical Documents (Documentation)
 
-* 🎵 [**HANS audio pipeline analysis & BGM modding research notes**](docs/AUDIO_RESEARCH.en.md) (`docs/AUDIO_RESEARCH.en.md`): A report analyzing the in-game sound class hierarchy and the MASTER bus direct-routing leak (Bypass) phenomenon
+* 🎵 [**HANS audio pipeline analysis & BGM modding research notes**](docs-en/AUDIO_RESEARCH.md) (`docs-en/AUDIO_RESEARCH.md`): A report analyzing the in-game sound class hierarchy and the MASTER bus direct-routing leak (Bypass) phenomenon

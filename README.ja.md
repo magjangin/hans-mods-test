@@ -267,4 +267,4 @@ hans-mods-test/
 
 ## 📚 追加の研究と技術ドキュメント（Documentation）
 
-* 🎵 [**HANS オーディオパイプライン分析 & BGM モディング研究記録**](docs/AUDIO_RESEARCH.ja.md)（`docs/AUDIO_RESEARCH.ja.md`）: ゲーム内のサウンドクラス階層構造と、MASTER バス直結リーク（Bypass）現象の分析レポート
+* 🎵 [**HANS オーディオパイプライン分析 & BGM モディング研究記録**](docs-ja/AUDIO_RESEARCH.md)（`docs-ja/AUDIO_RESEARCH.md`）: ゲーム内のサウンドクラス階層構造と、MASTER バス直結リーク（Bypass）現象の分析レポート

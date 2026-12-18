@@ -267,4 +267,4 @@ hans-mods-test/
 
 ## 📚 更多研究与技术文档（Documentation）
 
-* 🎵 [**HANS 音频流水线分析 & BGM 模组制作研究记录**](docs/AUDIO_RESEARCH.zh-CN.md)（`docs/AUDIO_RESEARCH.zh-CN.md`）：关于游戏内声音类层级结构以及 MASTER 总线直连泄漏（Bypass）现象的分析报告
+* 🎵 [**HANS 音频流水线分析 & BGM 模组制作研究记录**](docs-zh-CN/AUDIO_RESEARCH.md)（`docs-zh-CN/AUDIO_RESEARCH.md`）：关于游戏内声音类层级结构以及 MASTER 总线直连泄漏（Bypass）现象的分析报告
